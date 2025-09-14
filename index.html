@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>待办清单</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+    .container {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 400px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .todo-input {
+      display: flex;
+      margin-bottom: 20px;
+    }
+    .todo-input input {
+      flex-grow: 1;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .todo-input button {
+      padding: 10px;
+      border: none;
+      background-color: #5cb85c;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    li.completed {
+      text-decoration: line-through;
+      color: #aaa;
+    }
+    li button {
+      background: none;
+      border: none;
+      color: #d9534f;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>我的待办清单</h1>
+    <div class="todo-input">
+      <input type="text" id="todo-input" placeholder="输入你的任务...">
+      <button id="add-btn">添加</button>
+    </div>
+    <ul id="todo-list">
+      </ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
